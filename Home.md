@@ -17,7 +17,7 @@ the students of the host university)(RSO events can only be seen by members of t
 event, as well as rating the event with up to 5 stars. The application should offer some social
 network integration, e.g. posting from the application to Facebook or Google.
 
-#Schema#
+# Schema #
 
 **privilege denotes student, admin, or superAdmin**
 Enjoyer(privilege  
