@@ -1,3 +1,5 @@
+
+***
 Welcome to the COP4710_CollegeEventWebsite wiki!
 
 3 user levels: 
@@ -24,3 +26,5 @@ Enjoyer(privilege
 
 
 
+k
+***
