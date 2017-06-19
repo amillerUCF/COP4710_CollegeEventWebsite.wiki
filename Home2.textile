@@ -20,7 +20,7 @@ network integration, e.g. posting from the application to Facebook or Google.
 # Schema #
 
 **privilege denotes student, admin, or superAdmin**
-Enjoyer(+nid+: Integer*PRIMARY KEY*, privilege: String, email: String, password: String, RSOAffiliations: [Integer] *FOREIGN KEY to RSO table/rid*, uid: Integer *what university they are associated with*, name: String)
+Enjoyer(+nid+: Integer*PRIMARY KEY*, privilege: String, email: String, password: String, RSOAffiliations: [Integer] *FOREIGN KEY to RSO table/rid*, uid: Integer *what university they are associated with*, name: String, events: [Integer] * FOREIGN KEY to Event*)
 
 University(+uid+: Integer *PRIMARY KEY*,name: String, location: String, description: String, number_of_students: Integer, pictures: LONGBLOB)
 
