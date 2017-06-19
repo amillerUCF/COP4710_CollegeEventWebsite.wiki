@@ -24,7 +24,3 @@ network integration, e.g. posting from the application to Facebook or Google.
 **privilege denotes student, admin, or superAdmin**
 Enjoyer(privilege  
 
-
-
-k
-***
