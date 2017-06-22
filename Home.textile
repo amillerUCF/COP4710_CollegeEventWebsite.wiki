@@ -20,13 +20,13 @@ network integration, e.g. posting from the application to Facebook or Google.
 # Schema #
 
 **privilege denotes student, admin, or superAdmin**
-Enjoyer(+nid+: Integer*PRIMARY KEY*, privilege: String, email: String, password: String, RSOAffiliations: [Integer] *FOREIGN KEY to RSO table/rid*, uid: Integer *what university they are associated with*, name: String, events: [Integer] * FOREIGN KEY to Event*)
+Enjoyer(+nid+: Integer, privilege: String, email: String, password: String, RSOAffiliations: [Integer] *FOREIGN KEY to RSO table/rid*, uid: Integer *what university they are associated with*, name: String, events: [Integer] * FOREIGN KEY to Event*)
 
-University(+uid+: Integer *PRIMARY KEY*,name: String, location: String, description: String, number_of_students: Integer, pictures: LONGBLOB)
+University(+uid+: Integer, name: String, location: String, description: String, number_of_students: Integer, pictures: LONGBLOB)
 
 Event(+eid+: Integer, category: String, description: String, time: String, date: String, phone: String, email: String, name: String, rating: Double)
 
-Comments(+cid+: Integer *PRIMARY KEY*, eid: Integer *FOREIGN KEY to event, nid: Integer *FOREIGN KEY to the user/enjoyer*, date: String)
+Comments(+cid+: Integer, eid: Integer *FOREIGN KEY to event, nid: Integer *FOREIGN KEY to the user/enjoyer*, date: String)
 
 RSO(+rid+: Integer, number_of_members: Integer, events: [Integer] *store the event ids, list of ints*, name: String
 
